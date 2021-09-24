@@ -21,16 +21,21 @@ Day 2: Submit your progress in a Markdown Document on Slack including:
 
 
 
-Day 3: A dry-run 5-minute class presentation of your progress so far. We will provide feedback for implementation in your next iteration.
+Day 3: 
+* A dry-run 5-minute class presentation of your progress so far. We will provide feedback for implementation in your next iteration.
 
 
-Day 4: Submit your proposed revisions and additions in a Markdown Document on Slack.
+Day 4: 
+* Submit your proposed revisions and additions in a Markdown Document on Slack.
 
 
-Day 5: Submit your slides for the presentation. You may continue making edits before the presentation but this should be substantially complete. Use your slides to visually tell your story. Use the written report for longer narrative explanations.
+Day 5: 
+* Submit your slides for the presentation. You may continue making edits before the presentation but this should be substantially complete. 
+* Use your slides to visually tell your story. Use the written report for longer narrative explanations.
 
 
-Day 6 (Final Day): The entire class is reserved for presentations.
+Day 6 (Final Day): 
+* The entire class is reserved for presentations.
 
 
 Final Day + 1: Your written report and any other deliverables are due the day after your presentations. Your written reports should be written elaborations on the presentation format given in the presentation guidelines.
