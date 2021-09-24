@@ -6,18 +6,18 @@ The proposal statement, presentation, and deliverables are the official required
 
 _Day 1: Submit your propsal statement in a Markdown Document on Slack including:_
 
-_The kind of data or subject area you will use_
-_The kinds of questions you will ask of the data_
-_One or more data sources that will meet your requirements_
+* _The kind of data or subject area you will use_
+* _The kinds of questions you will ask of the data_
+* _One or more data sources that will meet your requirements_
 
 
 
 Day 2: Submit your progress in a Markdown Document on Slack including:
 
-A link to your dataset and a description of it (size, columns, missing data, etc)
-The questions your project will address
-The packages you plan to use (pandas, scikit-learn, etc.)
-The methods you plan to use (visualizing frequency, linear regression, time series, etc.)
+* A link to your dataset and a description of it (size, columns, missing data, etc)
+* The questions your project will address
+* The packages you plan to use (pandas, scikit-learn, etc.)
+* The methods you plan to use (visualizing frequency, linear regression, time series, etc.)
 
 
 
