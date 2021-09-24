@@ -4,11 +4,11 @@ Agile Project Management Guidelines
 The proposal statement, presentation, and deliverables are the official required deadlines. Most software development processes use some form of agile approach. For our cohort, in an effort to continuously improve and raise the quality of your projects, we will implement the following deadlines due at the end of each class:
 
 
-Day 1: Submit your propsal statement in a Markdown Document on Slack including:
+_Day 1: Submit your propsal statement in a Markdown Document on Slack including:_
 
-The kind of data or subject area you will use
-The kinds of questions you will ask of the data
-One or more data sources that will meet your requirements
+_The kind of data or subject area you will use_
+_The kinds of questions you will ask of the data_
+_One or more data sources that will meet your requirements_
 
 
 
