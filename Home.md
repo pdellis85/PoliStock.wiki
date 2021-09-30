@@ -6,7 +6,7 @@ The proposal statement, presentation, and deliverables are the official required
 
 _Day 1: Submit your propsal statement in a Markdown Document on Slack including:_
 
-- [ ] The kind of data or subject area you will use_
+- [X] The kind of data or subject area you will use_
 * _The kinds of questions you will ask of the data_
 * _One or more data sources that will meet your requirements_
 
